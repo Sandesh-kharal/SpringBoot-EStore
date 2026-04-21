@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: stores
+  datasource:
+    url: jdbc:mysql://localhost:3306/stores?createDatabaseIfNotExist=true
+    password: Oxygen@100
+    username: root
+
+server:
+  port: 8081
